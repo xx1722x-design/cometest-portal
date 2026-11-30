@@ -1,6 +1,7 @@
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { triggerAdPopup } from '../lib/adSystem'
+import { playSignatureGlitch } from '../lib/signature-effect'
 
 interface SimulationCardProps {
   id: string
@@ -24,7 +25,15 @@ export function SimulationCard({ id, title, description, icon, path, isTranslati
         e.preventDefault()
         e.stopPropagation()
         triggerAdPopup()
-        navigate(path)
+        playSignatureGlitch(e.currentTarget as HTMLElement)
+        setTimeout(() => {
+          // 외부 링크는 같은 탭에서 이동 (팝업 차단 회피 + 동일한 진입 경험)
+          if (path.startsWith('http')) {
+            window.location.href = path
+            return
+          }
+          navigate(path)
+        }, 250)
       }}
       style={{
         cursor: 'pointer',

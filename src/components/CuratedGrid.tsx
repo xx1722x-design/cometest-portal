@@ -100,6 +100,11 @@ export function CuratedGrid({ items, columns = 6 }: CuratedGridProps) {
         }
         // play_count 기록
         recordPlayCount(item)
+        // 외부 링크는 같은 탭에서 이동 (팝업 차단 회피 + 동일한 진입 경험)
+        if (item.path.startsWith('http')) {
+          window.location.href = item.path
+          return
+        }
         // 페이지 이동
         navigate(item.path)
       }, 250)

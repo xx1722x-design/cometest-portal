@@ -15,6 +15,17 @@ export interface SimulationItem {
 
 export const SIMULATIONS_DATA: SimulationItem[] = [
   {
+    id: 'decibel-meter',
+    title: 'Real-Time Decibel Meter',
+    description: 'Measure sound in real time with 3D visualizers — no install, right in your browser.',
+    category: 'optics_waves',
+    icon: '🔊',
+    path: 'https://db.cometest.com',
+    component: 'ExternalLink',
+    tags: ['sound', 'audio', 'decibel', 'wave', '3d', 'tool', 'external'],
+    play_count: 0,
+  },
+  {
     id: 'physics-blocks-simulation',
     title: 'Interactive Physics Blocks Tower',
     description: '🎯 Destroy a colossal tower of glowing blocks using realistic 3D physics. Drag blocks and launch the magenta ball to shatter the neon structure and test your strategy.',
