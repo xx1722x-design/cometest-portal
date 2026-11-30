@@ -8,7 +8,6 @@ export interface GameCategory {
 // Primary game categories
 export const PRIMARY_CATEGORIES: GameCategory[] = [
   { id: 'all', icon: '🎮', name: 'All' },
-  { id: 'web_games', icon: '🕹️', name: 'Web Games' },
   { id: 'space_universe', icon: '🌌', name: 'Space & Universe' },
   { id: 'physics_chemistry', icon: '🧪', name: 'Physics & Chemistry' },
   { id: 'optics_waves', icon: '💡', name: 'Optics & Waves' },

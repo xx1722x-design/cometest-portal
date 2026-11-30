@@ -22,7 +22,6 @@ const CATEGORIES = [
   { key: 'mathematics', i18nKey: 'mathematics', path: '/category/mathematics' },
   { key: 'technology', i18nKey: 'technology', path: '/category/technology' },
   { key: 'others', i18nKey: 'others', path: '/category/others' },
-  { key: 'web_games', i18nKey: 'web_games', path: '/game' },
   { key: 'puzzle', i18nKey: 'puzzle', path: '/puzzle' },
   { key: 'tests', i18nKey: 'tests', path: '/tests' },
 ]

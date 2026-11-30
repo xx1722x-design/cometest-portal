@@ -63,8 +63,9 @@ export function Terms() {
             </p>
             <h3 style={{ fontSize: '18px', fontWeight: '500', marginBottom: '12px', marginTop: '16px' }}>Portal Content License:</h3>
             <p>
-              Games and simulations on cometest.com are licensed for personal, non-commercial use only. Reproduction,
-              distribution, or commercial use without explicit written permission is prohibited.
+              Games and simulations on cometest.com are provided for your personal use while browsing the Services.
+              Reproduction, distribution, or republishing of this content elsewhere without explicit written permission
+              is prohibited.
             </p>
             <h3 style={{ fontSize: '18px', fontWeight: '500', marginBottom: '12px', marginTop: '16px' }}>Store Asset License:</h3>
             <p>

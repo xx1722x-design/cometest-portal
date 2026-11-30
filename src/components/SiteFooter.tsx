@@ -92,14 +92,6 @@ export function SiteFooter() {
             <strong>PhET Interactive Simulations:</strong> Physics education simulations developed by University of Colorado Boulder.
             Used for educational purposes under the Creative Commons BY 4.0 license.
           </p>
-          <p style={{ margin: '8px 0' }}>
-            <strong>Archive Notice:</strong> Cometest Portal is an educational simulation and interactive platform.
-            All content is provided for personal, non-commercial use only. Unauthorized commercial reproduction is prohibited.
-          </p>
-          <p style={{ margin: '8px 0' }}>
-            <strong>JS13KGames Entries:</strong> Selected web games are sourced from the annual JS13KGames competition,
-            featured here for educational and non-commercial archiving purposes.
-          </p>
         </div>
       </div>
     </footer>

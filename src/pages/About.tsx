@@ -136,7 +136,7 @@ export function About() {
           </section>
 
           <section style={{ marginBottom: '32px' }}>
-            <h2 style={{ fontSize: '24px', fontWeight: '600', marginBottom: '16px' }}>🏛️ Archive & Attribution</h2>
+            <h2 style={{ fontSize: '24px', fontWeight: '600', marginBottom: '16px' }}>🏛️ Licensing & Attribution</h2>
 
             <h3 style={{ fontSize: '18px', fontWeight: '500', marginBottom: '12px', marginTop: '16px' }}>
               PhET Interactive Simulations
@@ -153,11 +153,11 @@ export function About() {
             </ul>
 
             <h3 style={{ fontSize: '18px', fontWeight: '500', marginBottom: '12px', marginTop: '16px' }}>
-              Archive & Non-Commercial Notice
+              Content & Usage Notice
             </h3>
             <p>
-              <strong>Cometest Portal is an educational game and simulation archive</strong> operated for the public benefit.
-              All content is curated and provided for:
+              <strong>Cometest Portal is an interactive simulation and web game platform</strong> offering free access to
+              original content, supported by advertising and affiliate partnerships. Our content is curated and maintained for:
             </p>
             <ul style={{ marginTop: '8px', paddingLeft: '24px' }}>
               <li>✅ Educational use by students and teachers</li>
@@ -166,7 +166,7 @@ export function About() {
               <li>✅ Game development inspiration and study</li>
             </ul>
             <p style={{ marginTop: '16px', fontWeight: '500', color: '#d9534f' }}>
-              ❌ Commercial reproduction or redistribution of content without permission is strictly prohibited.
+              ❌ Reproduction or redistribution of Cometest's original content without permission is prohibited.
             </p>
           </section>
 

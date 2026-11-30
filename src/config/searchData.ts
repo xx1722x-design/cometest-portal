@@ -15,7 +15,6 @@ export interface SearchItem {
 
 // Category definitions with themes
 const CATEGORIES = [
-  { id: 'web_games', title: 'Web Games', icon: '🍔', path: '/game', keywords: ['game', 'games', 'play', 'interactive', 'web'] },
   { id: 'physics_chemistry', title: 'Physics & Chemistry', icon: '⚗️', path: '/chemistry', keywords: ['physics', 'chemistry', 'science', 'lab', 'experiment'] },
   { id: 'space_universe', title: 'Space & Universe', icon: '🌌', path: '/category/astronomy', keywords: ['space', 'astronomy', 'universe', 'cosmos', 'planet'] },
 ]
