@@ -1,0 +1,91 @@
+{
+  "lang": "en",
+  "htmlLang": "en",
+  "path": "/",
+  "label": "English",
+  "ogLocale": "en_US",
+  "order": 1,
+  "seo": {
+    "title": "Real-Time Decibel Meter & Noise Level Checker | db.cometest.com",
+    "description": "Measure real-time noise levels (dB) instantly with your microphone — no install needed. Compare against WHO/OSHA noise standards and save a shareable PNG report card. 100% free, runs entirely in your browser.",
+    "keywords": "decibel meter, sound level meter, noise level checker, dB meter online, free decibel meter",
+    "ogTitle": "Real-Time Decibel Meter | db.cometest.com",
+    "ogDescription": "Measure noise levels live with your microphone and see an instant WHO/OSHA-style verdict. Free, private, browser-based.",
+    "twitterTitle": "Real-Time Decibel Meter | db.cometest.com",
+    "twitterDescription": "Free browser-based noise meter — no install, no account."
+  },
+  "ui": {
+    "heroTitle": "Real-Time Decibel Meter",
+    "heroSubtitle": "Measure the sound around you right now with your microphone — no install, right in your browser.",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Resume",
+    "reset": "Reset",
+    "current": "Current",
+    "min": "Min",
+    "avg": "Avg",
+    "max": "Max",
+    "unit": "dB",
+    "calibLabel": "Mic sensitivity calibration",
+    "day": "Day",
+    "night": "Night",
+    "saveReport": "Save Report Card (PNG)",
+    "format916": "9:16 (Story)",
+    "format11": "1:1 (Square)",
+    "micDenied": "Microphone access was denied. Allow it in your browser settings and reload.",
+    "statusIdle": "Waiting to measure",
+    "statusOk": "Within limit",
+    "statusOver": "Over limit",
+    "statusQuiet": "Quiet",
+    "statusModerate": "Moderate",
+    "statusLoud": "Loud",
+    "statusRisk": "Hearing Risk",
+    "analogyLibrary": "Library",
+    "analogyConversation": "Normal conversation",
+    "analogyVacuum": "Vacuum cleaner / subway",
+    "analogyJet": "Jet engine at takeoff",
+    "affiliateTitle": "Recommended Gear",
+    "hubTitle": "More Cometest Tools",
+    "hubComingSoon": "Coming soon",
+    "disclaimer": "This meter is for reference only. Accuracy varies by device microphone and is not valid as legal evidence in disputes or complaints. For certified measurements, use a calibrated meter from an accredited measurement agency.",
+    "objWater": "Water",
+    "objFlame": "Flame",
+    "objBeads": "Beads",
+    "objTree": "Tree",
+    "objGlass": "Glass",
+    "objFerro": "Ferrofluid",
+    "glassRestore": "Restore Glass"
+  },
+  "affiliate": [
+    { "icon": "📟", "name": "Digital Sound Level Meter", "searchBase": "https://www.amazon.com/s?k=", "query": "digital sound level meter" },
+    { "icon": "🎧", "name": "Noise-Isolating Earplugs", "searchBase": "https://www.amazon.com/s?k=", "query": "noise isolating earplugs" },
+    { "icon": "🧱", "name": "Acoustic Foam Panels", "searchBase": "https://www.amazon.com/s?k=", "query": "acoustic foam panels" }
+  ],
+  "guide": {
+    "h2": "How to Use the Decibel Meter",
+    "p": [
+      "This free browser-based meter uses your device's microphone to show real-time noise levels in decibels (dB) — no install, no account. Tap Start, allow microphone access, and you'll see current, minimum, average, and maximum readings within a second. Everything is processed locally in your browser; no audio is ever recorded or uploaded.",
+      "Phone and laptop microphones can read 5–10 dB off from a calibrated meter, so use the Mic Sensitivity Calibration slider (-20 to +20 dB) to tune it to your device — the value is saved automatically. When you're done, tap Save Report Card to download a PNG with the date, duration, average/peak dB, and verdict, ready to share as a 9:16 story or 1:1 square image."
+    ],
+    "tableH3": "Decibel Levels at a Glance",
+    "tableHead": ["dB", "Level", "Everyday Example"],
+    "table": [
+      ["0–20", "Very quiet", "Rustling leaves, recording studio"],
+      ["20–40", "Quiet", "Library, quiet street at night"],
+      ["40–60", "Moderate", "Normal conversation, office"],
+      ["60–70", "Mildly loud", "TV at normal volume, washing machine"],
+      ["70–85", "Loud", "Vacuum cleaner, busy street"],
+      ["85–100", "Very loud", "Subway car, motorcycle"],
+      ["100–120", "Hearing damage risk", "Concert venue, jackhammer"],
+      ["120+", "Immediate danger", "Jet engine at takeoff, gunshot"]
+    ],
+    "faqH3": "Frequently Asked Questions",
+    "faq": [
+      { "q": "Can I use this reading as legal evidence?", "a": "No. This is a reference-only tool and is not admissible as legal evidence in noise complaints or disputes. For official complaints, you'll need a measurement from a calibrated, accredited sound level meter." },
+      { "q": "Why do different devices show different dB readings for the same sound?", "a": "Microphone hardware and OS-level audio processing vary between devices, so the same sound can register differently. Calibrating in a quiet baseline environment helps you track relative changes more reliably." },
+      { "q": "Does measurement continue if I switch tabs or lock my phone?", "a": "Mobile operating systems often throttle microphone access for background tabs. Keep this tab active and your screen on while measuring for accurate results." },
+      { "q": "What's the difference between average and peak dB?", "a": "The average reflects overall sound energy over the session, while the peak captures the single loudest instant. Noise rules in many places check both values." }
+    ],
+    "disclaimerFull": "This meter is for reference only. Accuracy varies by device microphone and is not valid as legal evidence in disputes or complaints. For certified measurements, use a calibrated meter from an accredited measurement agency."
+  }
+}

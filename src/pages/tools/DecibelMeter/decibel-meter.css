@@ -1,0 +1,424 @@
+/* decibel-meter.css — adapted from the standalone db.cometest.com tool's
+   style.css. Original rules were written against `:root` / `body`
+   (the tool was its own static page); here everything is scoped under
+   `.db-tool-page` so it can't leak variables or element-selector rules
+   into the rest of the cometest.com portal. */
+
+.db-tool-page {
+  --bg: #f1f5f9;
+  --bg-elevated: #ffffff;
+  --text: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #0284c7;
+  --accent-2: #0ea5e9;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --card-shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.06);
+  --radius: 18px;
+  --radius-sm: 12px;
+  --header-h: 56px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .db-tool-page:not([data-theme="light"]) {
+    --bg: #0b1220;
+    --bg-elevated: #151e2e;
+    --text: #e2e8f0;
+    --text-muted: #94a3b8;
+    --border: #253044;
+    --accent: #38bdf8;
+    --accent-2: #0ea5e9;
+    --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.35);
+  }
+}
+
+.db-tool-page[data-theme="dark"] {
+  --bg: #0b1220;
+  --bg-elevated: #151e2e;
+  --text: #e2e8f0;
+  --text-muted: #94a3b8;
+  --border: #253044;
+  --accent: #38bdf8;
+  --accent-2: #0ea5e9;
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.db-tool-page * { box-sizing: border-box; }
+
+.db-tool-page {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.db-tool-page .container {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.db-tool-page a { color: var(--accent); text-decoration: none; }
+
+/* ---------- header ---------- */
+.db-tool-page .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  background: color-mix(in srgb, var(--bg-elevated) 82%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.db-tool-page .header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.db-tool-page .hub-logo {
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+.db-tool-page .header-actions { display: flex; gap: 8px; }
+.db-tool-page .icon-btn {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 999px;
+  width: 38px;
+  height: 38px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.db-tool-page .lang-select {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 999px;
+  height: 38px;
+  padding: 0 14px;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+/* ---------- hero ---------- */
+.db-tool-page .hero { padding: 28px 20px 12px; text-align: center; }
+.db-tool-page .hero h1 { font-size: 1.5rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+.db-tool-page .hero .subtitle { color: var(--text-muted); font-size: 0.95rem; margin: 0; }
+
+/* ---------- tool card ---------- */
+.db-tool-page .tool-card {
+  background: color-mix(in srgb, var(--bg-elevated) 86%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--card-shadow);
+  padding: 24px 20px 28px;
+  margin-top: 16px;
+  position: relative;
+}
+
+.db-tool-page .mic-message {
+  color: var(--danger);
+  font-size: 0.85rem;
+  min-height: 0;
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+/* ---------- 3D stage ----------
+   Dedicated studio box the Three.js visualizer renders into. Deliberately
+   always dark regardless of site theme so glass refraction / flame glow /
+   metal specular highlights stay legible, and so the dB/badge HUD chips
+   (fixed light text) never need to branch on light vs dark mode. */
+.db-tool-page .stage-wrap {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 28%, #1b2740 0%, #060a14 72%);
+  margin-bottom: 14px;
+  touch-action: none;
+}
+@media (max-width: 480px) {
+  .db-tool-page .stage-wrap { height: 280px; }
+}
+.db-tool-page .stage-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+.db-tool-page .stage-canvas:active { cursor: grabbing; }
+
+.db-tool-page .stage-hud-top {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  background: rgba(8, 12, 22, 0.55);
+  backdrop-filter: blur(6px);
+  padding: 6px 14px;
+  border-radius: 999px;
+  pointer-events: none;
+}
+.db-tool-page .stage-hud-top span { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; color: #f8fafc; }
+.db-tool-page .stage-hud-top small { font-size: 0.75rem; color: #cbd5e1; }
+
+.db-tool-page .stage-hud-bottom {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  pointer-events: none;
+}
+.db-tool-page .stage-hud-bottom .badge { background: rgba(255, 255, 255, 0.14); color: #f1f5f9; }
+.db-tool-page .stage-hud-bottom .analogy { background: rgba(8, 12, 22, 0.45); padding: 2px 10px; border-radius: 999px; color: #cbd5e1; }
+
+.db-tool-page .stage-restore-btn {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background: rgba(239, 68, 68, 0.92);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 9px 18px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.db-tool-page .obj-pills {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 5px;
+  margin-bottom: 20px;
+}
+.db-tool-page .obj-pills button {
+  width: 38px;
+  height: 38px;
+  border: none;
+  background: transparent;
+  border-radius: 50%;
+  font-size: 1.15rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+.db-tool-page .obj-pills button.active { background: var(--accent); transform: scale(1.06); }
+
+.db-tool-page .badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  background: var(--border);
+  color: var(--text);
+}
+.db-tool-page .badge[data-level="ok"], .db-tool-page .badge[data-level="quiet"] { background: color-mix(in srgb, var(--success) 18%, transparent); color: var(--success); }
+.db-tool-page .badge[data-level="moderate"] { background: color-mix(in srgb, var(--warning) 18%, transparent); color: var(--warning); }
+.db-tool-page .badge[data-level="over"], .db-tool-page .badge[data-level="loud"] { background: color-mix(in srgb, #f97316 18%, transparent); color: #f97316; }
+.db-tool-page .badge[data-level="risk"] { background: color-mix(in srgb, var(--danger) 18%, transparent); color: var(--danger); }
+.db-tool-page .analogy { font-size: 0.8rem; color: var(--text-muted); }
+
+.db-tool-page .controls { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 10px; margin-bottom: 20px; }
+.db-tool-page .btn {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: var(--radius-sm);
+  padding: 13px 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.08s ease, opacity 0.15s ease;
+}
+.db-tool-page .btn:active { transform: scale(0.97); }
+.db-tool-page .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.db-tool-page .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.db-tool-page .btn-secondary { background: var(--accent-2); border-color: var(--accent-2); color: #fff; }
+.db-tool-page .btn-ghost { background: transparent; }
+.db-tool-page .full-width { width: 100%; grid-column: 1 / -1; }
+
+.db-tool-page .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 18px; }
+.db-tool-page .stat-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 6px;
+  text-align: center;
+}
+.db-tool-page .stat-label { display: block; font-size: 0.7rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+.db-tool-page .stat-value { display: block; font-size: 1.25rem; font-weight: 800; margin-top: 2px; }
+
+.db-tool-page .graph-canvas {
+  width: 100%;
+  height: 140px;
+  display: block;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  margin-bottom: 18px;
+}
+
+.db-tool-page .settings-row { display: flex; flex-direction: column; gap: 16px; margin-bottom: 18px; }
+.db-tool-page .calibration label { font-size: 0.85rem; font-weight: 600; display: block; margin-bottom: 6px; }
+.db-tool-page .calibration input[type="range"] { width: 100%; accent-color: var(--accent); }
+
+.db-tool-page .daynight-toggle { display: flex; background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 4px; }
+.db-tool-page .daynight-toggle button {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 8px 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.db-tool-page .daynight-toggle button.active { background: var(--accent); color: #fff; }
+
+.db-tool-page .report-format { display: flex; gap: 18px; justify-content: center; margin-top: 10px; font-size: 0.85rem; color: var(--text-muted); }
+.db-tool-page .report-format label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+
+/* ---------- ad slots (fixed height to avoid CLS) ---------- */
+.db-tool-page .ad-slot {
+  min-height: 100px;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  max-width: 560px;
+}
+.db-tool-page .ad-slot-label { letter-spacing: 0.1em; }
+
+/* ---------- affiliate ---------- */
+.db-tool-page .affiliate { margin-top: 8px; }
+.db-tool-page .affiliate h2 { font-size: 1.15rem; margin-bottom: 12px; }
+.db-tool-page .affiliate-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.db-tool-page .affiliate-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px 8px;
+  text-align: center;
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.db-tool-page .affiliate-icon { font-size: 1.6rem; }
+
+/* ---------- guide ---------- */
+.db-tool-page .guide { margin-top: 32px; }
+.db-tool-page .guide h2 { font-size: 1.25rem; margin-bottom: 12px; }
+.db-tool-page .guide h3 { font-size: 1.05rem; margin: 24px 0 10px; }
+.db-tool-page .guide p { color: var(--text-muted); font-size: 0.92rem; margin: 0 0 14px; }
+
+.db-tool-page .table-wrap { overflow-x: auto; border-radius: var(--radius-sm); border: 1px solid var(--border); }
+.db-tool-page .db-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; min-width: 420px; }
+.db-tool-page .db-table th, .db-tool-page .db-table td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.db-tool-page .db-table th { background: var(--bg); font-weight: 700; }
+.db-tool-page .db-table tr:last-child td { border-bottom: none; }
+
+.db-tool-page .faq-list { display: flex; flex-direction: column; gap: 8px; }
+.db-tool-page .faq-item { border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; background: var(--bg-elevated); }
+.db-tool-page .faq-question {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 14px 16px;
+  cursor: pointer;
+  position: relative;
+}
+.db-tool-page .faq-question::after { content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-size: 1.1rem; color: var(--text-muted); }
+.db-tool-page .faq-item.open .faq-question::after { content: "−"; }
+.db-tool-page .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.2s ease; padding: 0 16px; }
+.db-tool-page .faq-item.open .faq-answer { max-height: 400px; padding: 0 16px 16px; }
+.db-tool-page .faq-answer p { margin: 0; font-size: 0.88rem; color: var(--text-muted); }
+
+.db-tool-page .disclaimer { font-size: 0.78rem; color: var(--text-muted); border-top: 1px solid var(--border); padding-top: 14px; margin-top: 20px; }
+
+/* ---------- hub grid ---------- */
+.db-tool-page .hub-section { margin-top: 32px; margin-bottom: 40px; }
+.db-tool-page .hub-section h2 { font-size: 1.15rem; margin-bottom: 12px; }
+.db-tool-page .hub-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.db-tool-page .hub-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--text);
+  position: relative;
+}
+.db-tool-page .hub-card-soon { opacity: 0.6; }
+.db-tool-page .hub-icon { font-size: 1.4rem; }
+.db-tool-page .hub-name { font-weight: 700; font-size: 0.9rem; }
+.db-tool-page .hub-desc { font-size: 0.75rem; color: var(--text-muted); }
+.db-tool-page .hub-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 0.65rem;
+  background: var(--border);
+  color: var(--text-muted);
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+/* ---------- footer ---------- */
+.db-tool-page .db-tool-footer { padding: 24px 20px 40px; text-align: center; color: var(--text-muted); font-size: 0.8rem; }
+
+/* ---------- responsive ---------- */
+@media (min-width: 640px) {
+  .db-tool-page .container { max-width: 680px; }
+  .db-tool-page .hero h1 { font-size: 1.9rem; }
+}
+
+@media (max-width: 380px) {
+  .db-tool-page .controls { grid-template-columns: 1fr 1fr; }
+  .db-tool-page .full-width { grid-column: 1 / -1; }
+  .db-tool-page .stats-grid { grid-template-columns: repeat(2, 1fr); }
+}

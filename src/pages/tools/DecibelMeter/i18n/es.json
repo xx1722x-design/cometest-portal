@@ -1,0 +1,91 @@
+{
+  "lang": "es",
+  "htmlLang": "es",
+  "path": "/es/",
+  "label": "Español",
+  "ogLocale": "es_ES",
+  "order": 6,
+  "seo": {
+    "title": "Medidor de Decibelios en Tiempo Real | db.cometest.com",
+    "description": "Mide el nivel de ruido (dB) al instante con tu micrófono — sin instalar nada. Compara con los estándares OMS/OSHA y guarda una tarjeta de resultados en PNG. 100% gratis, funciona todo en el navegador.",
+    "keywords": "medidor de decibelios, sonómetro, medir ruido online, medidor de decibelios gratis",
+    "ogTitle": "Medidor de Decibelios en Tiempo Real | db.cometest.com",
+    "ogDescription": "Mide el ruido en vivo con tu micrófono y obtén un veredicto instantáneo según normas OMS/OSHA. Gratis, privado, en el navegador.",
+    "twitterTitle": "Medidor de Decibelios en Tiempo Real | db.cometest.com",
+    "twitterDescription": "Medidor de ruido gratuito en el navegador, sin instalación."
+  },
+  "ui": {
+    "heroTitle": "Medidor de Decibelios en Tiempo Real",
+    "heroSubtitle": "Mide el sonido a tu alrededor ahora mismo con tu micrófono — sin instalar nada, directamente en el navegador.",
+    "start": "Iniciar",
+    "pause": "Pausar",
+    "resume": "Reanudar",
+    "reset": "Reiniciar",
+    "current": "Actual",
+    "min": "Mín",
+    "avg": "Prom",
+    "max": "Máx",
+    "unit": "dB",
+    "calibLabel": "Calibración del micrófono",
+    "day": "Día",
+    "night": "Noche",
+    "saveReport": "Guardar tarjeta (PNG)",
+    "format916": "9:16 (Historia)",
+    "format11": "1:1 (Cuadrado)",
+    "micDenied": "Se denegó el acceso al micrófono. Permítelo en la configuración del navegador y recarga la página.",
+    "statusIdle": "Esperando medición",
+    "statusOk": "Dentro del límite",
+    "statusOver": "Fuera del límite",
+    "statusQuiet": "Silencioso",
+    "statusModerate": "Moderado",
+    "statusLoud": "Ruidoso",
+    "statusRisk": "Riesgo auditivo",
+    "analogyLibrary": "Biblioteca",
+    "analogyConversation": "Conversación normal",
+    "analogyVacuum": "Aspiradora / metro",
+    "analogyJet": "Despegue de un avión a reacción",
+    "affiliateTitle": "Equipo recomendado",
+    "hubTitle": "Más herramientas de Cometest",
+    "hubComingSoon": "Próximamente",
+    "disclaimer": "Este medidor es solo de referencia. La precisión varía según el micrófono del dispositivo y no es válida como prueba legal en disputas o reclamaciones. Para mediciones certificadas, usa un medidor calibrado de una agencia acreditada.",
+    "objWater": "Agua",
+    "objFlame": "Llama",
+    "objBeads": "Cuentas",
+    "objTree": "Árbol",
+    "objGlass": "Copa",
+    "objFerro": "Ferrofluido",
+    "glassRestore": "Restaurar copa"
+  },
+  "affiliate": [
+    { "icon": "📟", "name": "Sonómetro digital", "searchBase": "https://www.amazon.es/s?k=", "query": "sonómetro digital" },
+    { "icon": "🎧", "name": "Tapones para los oídos", "searchBase": "https://www.amazon.es/s?k=", "query": "tapones oidos antirruido" },
+    { "icon": "🧱", "name": "Paneles acústicos", "searchBase": "https://www.amazon.es/s?k=", "query": "paneles acusticos absorcion" }
+  ],
+  "guide": {
+    "h2": "Cómo usar el medidor de decibelios",
+    "p": [
+      "Esta herramienta gratuita basada en el navegador usa el micrófono de tu dispositivo para mostrar el nivel de ruido en tiempo real, en decibelios (dB) — sin instalación, sin cuenta. Pulsa Iniciar, permite el acceso al micrófono y en un segundo verás los valores actual, mínimo, promedio y máximo. Todo se procesa localmente en el navegador; el audio nunca se grava ni se sube.",
+      "Los micrófonos de teléfonos y portátiles pueden diferir 5–10 dB de un medidor calibrado, así que usa el control de calibración (-20 a +20 dB) para ajustarlo a tu dispositivo — el valor se guarda automáticamente. Al terminar, pulsa «Guardar tarjeta» para descargar un PNG con la fecha, duración, dB promedio/máximo y veredicto, listo para compartir en formato 9:16 o 1:1."
+    ],
+    "tableH3": "Niveles de decibelios de un vistazo",
+    "tableHead": ["dB", "Nivel", "Ejemplo cotidiano"],
+    "table": [
+      ["0–20", "Muy silencioso", "Hojas susurrando, estudio de grabación"],
+      ["20–40", "Silencioso", "Biblioteca, calle tranquila de noche"],
+      ["40–60", "Moderado", "Conversación normal, oficina"],
+      ["60–70", "Algo ruidoso", "TV a volumen normal, lavadora"],
+      ["70–85", "Ruidoso", "Aspiradora, calle concurrida"],
+      ["85–100", "Muy ruidoso", "Vagón de metro, motocicleta"],
+      ["100–120", "Riesgo auditivo", "Concierto, martillo neumático"],
+      ["120+", "Peligro inmediato", "Despegue de un avión a reacción, disparo"]
+    ],
+    "faqH3": "Preguntas frecuentes",
+    "faq": [
+      { "q": "¿Puedo usar esta medición como prueba legal?", "a": "No. Esta herramienta es solo de referencia y no es válida como prueba legal en quejas o disputas por ruido. Para una queja oficial necesitarás una medición de un sonómetro calibrado y acreditado." },
+      { "q": "¿Por qué diferentes dispositivos muestran distintos dB para el mismo sonido?", "a": "El hardware del micrófono y el procesamiento de audio del sistema varían según el dispositivo, por lo que el mismo sonido se registra de forma distinta. Calibrar en un entorno silencioso ayuda a seguir los cambios relativos con más fiabilidad." },
+      { "q": "¿La medición continúa si cambio de pestaña o bloqueo el teléfono?", "a": "Los sistemas móviles suelen limitar el acceso al micrófono en pestañas en segundo plano. Mantén esta pestaña activa y la pantalla encendida para obtener resultados precisos." },
+      { "q": "¿Cuál es la diferencia entre el dB promedio y el pico?", "a": "El promedio refleja la energía sonora total de la sesión, mientras que el pico captura el instante más ruidoso. Muchas normativas de ruido comprueban ambos valores." }
+    ],
+    "disclaimerFull": "Este medidor es solo de referencia. La precisión varía según el micrófono del dispositivo y no es válida como prueba legal en disputas o reclamaciones. Para mediciones certificadas, usa un medidor calibrado de una agencia acreditada."
+  }
+}

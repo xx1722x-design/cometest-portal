@@ -1,0 +1,91 @@
+{
+  "lang": "fr",
+  "htmlLang": "fr",
+  "path": "/fr/",
+  "label": "Français",
+  "ogLocale": "fr_FR",
+  "order": 5,
+  "seo": {
+    "title": "Sonomètre en temps réel - Mesurer le bruit en décibels | db.cometest.com",
+    "description": "Mesurez le niveau de bruit (dB) en temps réel avec votre micro — sans installation. Comparez aux normes OMS/OSHA et téléchargez une carte de résultat en PNG. 100% gratuit, directement dans votre navigateur.",
+    "keywords": "sonomètre, mesure décibel, niveau de bruit, décibelmètre gratuit en ligne",
+    "ogTitle": "Sonomètre en temps réel | db.cometest.com",
+    "ogDescription": "Mesurez le bruit en direct avec votre micro et obtenez un verdict instantané selon les normes OMS/OSHA. Gratuit, privé, dans le navigateur.",
+    "twitterTitle": "Sonomètre en temps réel | db.cometest.com",
+    "twitterDescription": "Sonomètre gratuit dans le navigateur — sans installation."
+  },
+  "ui": {
+    "heroTitle": "Sonomètre en temps réel",
+    "heroSubtitle": "Mesurez le bruit autour de vous dès maintenant avec votre micro — sans installation, directement dans le navigateur.",
+    "start": "Démarrer",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "reset": "Réinitialiser",
+    "current": "Actuel",
+    "min": "Min",
+    "avg": "Moy",
+    "max": "Max",
+    "unit": "dB",
+    "calibLabel": "Calibration du micro",
+    "day": "Jour",
+    "night": "Nuit",
+    "saveReport": "Enregistrer la carte (PNG)",
+    "format916": "9:16 (Story)",
+    "format11": "1:1 (Carré)",
+    "micDenied": "L'accès au microphone a été refusé. Autorisez-le dans les paramètres du navigateur puis rechargez la page.",
+    "statusIdle": "En attente de mesure",
+    "statusOk": "Dans la limite",
+    "statusOver": "Au-dessus de la limite",
+    "statusQuiet": "Calme",
+    "statusModerate": "Modéré",
+    "statusLoud": "Bruyant",
+    "statusRisk": "Risque auditif",
+    "analogyLibrary": "Bibliothèque",
+    "analogyConversation": "Conversation normale",
+    "analogyVacuum": "Aspirateur / métro",
+    "analogyJet": "Décollage d'un avion à réaction",
+    "affiliateTitle": "Équipement recommandé",
+    "hubTitle": "Autres outils Cometest",
+    "hubComingSoon": "Bientôt disponible",
+    "disclaimer": "Cet outil est fourni à titre indicatif uniquement. La précision varie selon le microphone de l'appareil et n'est pas valable comme preuve légale en cas de litige. Pour une mesure certifiée, utilisez un sonomètre calibré d'un organisme accrédité.",
+    "objWater": "Eau",
+    "objFlame": "Flamme",
+    "objBeads": "Billes",
+    "objTree": "Arbre",
+    "objGlass": "Verre",
+    "objFerro": "Ferrofluide",
+    "glassRestore": "Restaurer le verre"
+  },
+  "affiliate": [
+    { "icon": "📟", "name": "Sonomètre numérique", "searchBase": "https://www.amazon.fr/s?k=", "query": "sonomètre numérique" },
+    { "icon": "🎧", "name": "Bouchons d'oreille anti-bruit", "searchBase": "https://www.amazon.fr/s?k=", "query": "bouchons d'oreille anti-bruit" },
+    { "icon": "🧱", "name": "Panneaux acoustiques", "searchBase": "https://www.amazon.fr/s?k=", "query": "panneaux acoustiques absorption" }
+  ],
+  "guide": {
+    "h2": "Comment utiliser le sonomètre",
+    "p": [
+      "Cet outil gratuit, basé sur le navigateur, utilise le microphone de votre appareil pour afficher le niveau de bruit en temps réel, en décibels (dB) — sans installation, sans compte. Appuyez sur Démarrer, autorisez le micro, et en une seconde vous verrez les valeurs actuelle, minimale, moyenne et maximale. Tout est traité localement dans le navigateur ; aucun son n'est jamais enregistré ni envoyé.",
+      "Les microphones de téléphone ou d'ordinateur peuvent dévier de 5 à 10 dB par rapport à un sonomètre calibré : utilisez le curseur de calibration (-20 à +20 dB) pour l'ajuster à votre appareil — la valeur est enregistrée automatiquement. Une fois la mesure terminée, appuyez sur « Enregistrer la carte » pour télécharger un PNG avec la date, la durée, les dB moyen/maximal et le verdict, prêt à partager au format 9:16 ou 1:1."
+    ],
+    "tableH3": "Niveaux de décibels en un coup d'œil",
+    "tableHead": ["dB", "Niveau", "Exemple du quotidien"],
+    "table": [
+      ["0–20", "Très calme", "Feuilles qui bruissent, studio d'enregistrement"],
+      ["20–40", "Calme", "Bibliothèque, rue calme la nuit"],
+      ["40–60", "Modéré", "Conversation normale, bureau"],
+      ["60–70", "Un peu bruyant", "Télévision à volume normal, lave-linge"],
+      ["70–85", "Bruyant", "Aspirateur, rue animée"],
+      ["85–100", "Très bruyant", "Rame de métro, moto"],
+      ["100–120", "Risque auditif", "Salle de concert, marteau-piqueur"],
+      ["120+", "Danger immédiat", "Décollage d'un avion à réaction, coup de feu"]
+    ],
+    "faqH3": "Questions fréquentes",
+    "faq": [
+      { "q": "Puis-je utiliser cette mesure comme preuve légale ?", "a": "Non. Cet outil est purement indicatif et n'est pas recevable comme preuve légale en cas de plainte ou de litige. Pour une démarche officielle, il faut une mesure effectuée avec un sonomètre calibré et accrédité." },
+      { "q": "Pourquoi deux appareils affichent-ils des dB différents pour le même son ?", "a": "Le matériel du microphone et le traitement audio du système varient selon l'appareil, donc le même son peut être mesuré différemment. Calibrer dans un environnement calme aide à suivre les variations relatives plus fiablement." },
+      { "q": "La mesure continue-t-elle si je change d'onglet ou verrouille mon téléphone ?", "a": "Les systèmes mobiles limitent souvent l'accès au microphone pour les onglets en arrière-plan. Gardez cet onglet actif et l'écran allumé pour des résultats fiables." },
+      { "q": "Quelle est la différence entre la moyenne et le pic en dB ?", "a": "La moyenne reflète l'énergie sonore globale de la session, tandis que le pic capture l'instant le plus bruyant. De nombreuses réglementations vérifient les deux valeurs." }
+    ],
+    "disclaimerFull": "Cet outil est fourni à titre indicatif uniquement. La précision varie selon le microphone de l'appareil et n'est pas valable comme preuve légale en cas de litige. Pour une mesure certifiée, utilisez un sonomètre calibré d'un organisme accrédité."
+  }
+}

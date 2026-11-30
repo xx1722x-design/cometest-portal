@@ -1,0 +1,107 @@
+{
+  "hub": "https://cometest.com",
+  "tools": [
+    {
+      "id": "db",
+      "icon": "🔊",
+      "status": "live",
+      "url": "https://cometest.com/db",
+      "name": { "en": "Decibel Meter", "ko": "데시벨 측정기", "ja": "デシベル測定器", "de": "Dezibel-Messgerät", "fr": "Sonomètre", "es": "Medidor de Decibelios", "zh-tw": "分貝計", "zh-cn": "分贝仪" },
+      "desc": {
+        "en": "Real-time noise & floor-noise meter",
+        "ko": "실시간 소음·층간소음 측정",
+        "ja": "リアルタイム騒音・階間騒音測定",
+        "de": "Echtzeit-Geräusch- und Trittschallmessung",
+        "fr": "Mesure du bruit en temps réel",
+        "es": "Medición de ruido en tiempo real",
+        "zh-tw": "即時噪音與樓層噪音測量",
+        "zh-cn": "实时噪音与楼层噪音测量"
+      }
+    },
+    {
+      "id": "pixel",
+      "icon": "📐",
+      "status": "soon",
+      "url": "https://pixel.cometest.com",
+      "name": { "en": "Pixel Ruler", "ko": "픽셀 눈금자", "ja": "ピクセル定規", "de": "Pixel-Lineal", "fr": "Règle en pixels", "es": "Regla de píxeles", "zh-tw": "像素尺", "zh-cn": "像素尺" },
+      "desc": {
+        "en": "Measure on-screen length & pixels",
+        "ko": "화면 속 길이·픽셀 측정",
+        "ja": "画面上の長さ・ピクセルを測定",
+        "de": "Länge und Pixel auf dem Bildschirm messen",
+        "fr": "Mesurer la longueur et les pixels à l'écran",
+        "es": "Mide longitud y píxeles en pantalla",
+        "zh-tw": "測量螢幕上的長度與像素",
+        "zh-cn": "测量屏幕上的长度与像素"
+      }
+    },
+    {
+      "id": "hz",
+      "icon": "🎵",
+      "status": "soon",
+      "url": "https://hz.cometest.com",
+      "name": { "en": "Hearing Frequency Test", "ko": "주파수 청력 테스트", "ja": "聴覚周波数テスト", "de": "Hörfrequenztest", "fr": "Test de fréquence auditive", "es": "Prueba de frecuencia auditiva", "zh-tw": "聽力頻率測試", "zh-cn": "听力频率测试" },
+      "desc": {
+        "en": "Find the frequency range you can hear",
+        "ko": "내 귀가 들을 수 있는 주파수 범위",
+        "ja": "自分が聞こえる周波数の範囲を確認",
+        "de": "Finde heraus, welche Frequenzen du hörst",
+        "fr": "Découvrez la plage de fréquences que vous entendez",
+        "es": "Descubre el rango de frecuencias que oyes",
+        "zh-tw": "找出你能聽到的頻率範圍",
+        "zh-cn": "找出你能听到的频率范围"
+      }
+    },
+    {
+      "id": "key",
+      "icon": "⌨️",
+      "status": "soon",
+      "url": "https://key.cometest.com",
+      "name": { "en": "Keyboard Tester", "ko": "키보드 테스터", "ja": "キーボードテスター", "de": "Tastatur-Tester", "fr": "Testeur de clavier", "es": "Probador de teclado", "zh-tw": "鍵盤測試器", "zh-cn": "键盘测试器" },
+      "desc": {
+        "en": "Test key inputs & ghosting",
+        "ko": "키 입력 및 고스팅 테스트",
+        "ja": "キー入力とゴースティングをテスト",
+        "de": "Tastenanschläge und Ghosting testen",
+        "fr": "Testez les touches et le ghosting",
+        "es": "Prueba las teclas y el ghosting",
+        "zh-tw": "測試按鍵輸入與鬼鍵",
+        "zh-cn": "测试按键输入与鬼键"
+      }
+    },
+    {
+      "id": "click",
+      "icon": "🖱️",
+      "status": "soon",
+      "url": "https://click.cometest.com",
+      "name": { "en": "Click Speed Test", "ko": "클릭 속도 테스트", "ja": "クリックスピードテスト", "de": "Klickgeschwindigkeitstest", "fr": "Test de vitesse de clic", "es": "Prueba de velocidad de clic", "zh-tw": "點擊速度測試", "zh-cn": "点击速度测试" },
+      "desc": {
+        "en": "Measure your clicks per second",
+        "ko": "초당 클릭 수(CPS) 측정",
+        "ja": "1秒あたりのクリック数を測定",
+        "de": "Misst deine Klicks pro Sekunde",
+        "fr": "Mesurez vos clics par seconde",
+        "es": "Mide tus clics por segundo",
+        "zh-tw": "測量每秒點擊次數",
+        "zh-cn": "测量每秒点击次数"
+      }
+    },
+    {
+      "id": "ear",
+      "icon": "👂",
+      "status": "soon",
+      "url": "https://ear.cometest.com",
+      "name": { "en": "Hearing Age Test", "ko": "청력 테스트", "ja": "聴力年齢テスト", "de": "Hörtest-Alter", "fr": "Test d'âge auditif", "es": "Prueba de edad auditiva", "zh-tw": "聽力年齡測試", "zh-cn": "听力年龄测试" },
+      "desc": {
+        "en": "Find out your hearing age",
+        "ko": "내 청력 나이는 몇 살일까?",
+        "ja": "あなたの聴力年齢をチェック",
+        "de": "Finde dein Hörvermögen-Alter heraus",
+        "fr": "Découvrez votre âge auditif",
+        "es": "Descubre tu edad auditiva",
+        "zh-tw": "找出你的聽力年齡",
+        "zh-cn": "找出你的听力年龄"
+      }
+    }
+  ]
+}

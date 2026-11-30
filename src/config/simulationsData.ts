@@ -20,9 +20,9 @@ export const SIMULATIONS_DATA: SimulationItem[] = [
     description: 'Measure sound in real time with 3D visualizers — no install, right in your browser.',
     category: 'optics_waves',
     icon: '🔊',
-    path: 'https://db.cometest.com',
-    component: 'ExternalLink',
-    tags: ['sound', 'audio', 'decibel', 'wave', '3d', 'tool', 'external'],
+    path: '/db',
+    component: 'DecibelMeterTool',
+    tags: ['sound', 'audio', 'decibel', 'wave', '3d', 'tool'],
     play_count: 0,
   },
   {

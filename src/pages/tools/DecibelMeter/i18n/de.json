@@ -1,0 +1,91 @@
+{
+  "lang": "de",
+  "htmlLang": "de",
+  "path": "/de/",
+  "label": "Deutsch",
+  "ogLocale": "de_DE",
+  "order": 4,
+  "seo": {
+    "title": "Echtzeit-Dezibel-Messgerät & Lautstärke messen | db.cometest.com",
+    "description": "Messen Sie den Geräuschpegel (dB) in Echtzeit mit Ihrem Mikrofon — keine Installation nötig. Vergleich mit WHO/OSHA-Normen und PNG-Ergebniskarte zum Teilen. 100% kostenlos, läuft komplett im Browser.",
+    "keywords": "Dezibel Messgerät, Schallpegelmesser, Lautstärke messen online, kostenloser Dezibelmesser",
+    "ogTitle": "Echtzeit-Dezibel-Messgerät | db.cometest.com",
+    "ogDescription": "Geräuschpegel live mit dem Mikrofon messen und sofort nach WHO/OSHA einordnen. Kostenlos, privat, direkt im Browser.",
+    "twitterTitle": "Echtzeit-Dezibel-Messgerät | db.cometest.com",
+    "twitterDescription": "Kostenloser browserbasierter Lautstärkemesser — keine Installation."
+  },
+  "ui": {
+    "heroTitle": "Echtzeit-Dezibel-Messgerät",
+    "heroSubtitle": "Messen Sie die Lautstärke um Sie herum sofort mit Ihrem Mikrofon — ohne Installation, direkt im Browser.",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Fortsetzen",
+    "reset": "Zurücksetzen",
+    "current": "Aktuell",
+    "min": "Min",
+    "avg": "Ø",
+    "max": "Max",
+    "unit": "dB",
+    "calibLabel": "Mikrofon-Kalibrierung",
+    "day": "Tag",
+    "night": "Nacht",
+    "saveReport": "Ergebniskarte speichern (PNG)",
+    "format916": "9:16 (Story)",
+    "format11": "1:1 (Quadrat)",
+    "micDenied": "Der Mikrofonzugriff wurde verweigert. Erlauben Sie ihn in den Browser-Einstellungen und laden Sie die Seite neu.",
+    "statusIdle": "Wartet auf Messung",
+    "statusOk": "Im Rahmen",
+    "statusOver": "Über dem Grenzwert",
+    "statusQuiet": "Leise",
+    "statusModerate": "Mäßig",
+    "statusLoud": "Laut",
+    "statusRisk": "Gehörschädigend",
+    "analogyLibrary": "Bibliothek",
+    "analogyConversation": "Normales Gespräch",
+    "analogyVacuum": "Staubsauger / U-Bahn",
+    "analogyJet": "Düsentriebwerk beim Start",
+    "affiliateTitle": "Empfohlenes Zubehör",
+    "hubTitle": "Weitere Cometest-Tools",
+    "hubComingSoon": "Demnächst",
+    "disclaimer": "Dieses Messgerät dient nur als Orientierung. Die Genauigkeit variiert je nach Gerätemikrofon und ist bei Streitigkeiten oder Beschwerden nicht als rechtsgültiger Nachweis zulässig. Für zertifizierte Messungen nutzen Sie ein kalibriertes Gerät einer akkreditierten Messstelle.",
+    "objWater": "Wasser",
+    "objFlame": "Flamme",
+    "objBeads": "Kugeln",
+    "objTree": "Baum",
+    "objGlass": "Glas",
+    "objFerro": "Ferrofluid",
+    "glassRestore": "Glas wiederherstellen"
+  },
+  "affiliate": [
+    { "icon": "📟", "name": "Digitaler Schallpegelmesser", "searchBase": "https://www.amazon.de/s?k=", "query": "digitaler Schallpegelmesser" },
+    { "icon": "🎧", "name": "Lärmschutz-Ohrstöpsel", "searchBase": "https://www.amazon.de/s?k=", "query": "Gehörschutz Ohrstöpsel" },
+    { "icon": "🧱", "name": "Akustik-Schaumstoffplatten", "searchBase": "https://www.amazon.de/s?k=", "query": "Akustikschaumstoff Platten" }
+  ],
+  "guide": {
+    "h2": "So benutzen Sie das Dezibel-Messgerät",
+    "p": [
+      "Dieses kostenlose, browserbasierte Messgerät nutzt das Mikrofon Ihres Geräts, um den Geräuschpegel in Echtzeit in Dezibel (dB) anzuzeigen — ohne Installation, ohne Konto. Tippen Sie auf Start, erlauben Sie den Mikrofonzugriff, und innerhalb einer Sekunde sehen Sie aktuelle, minimale, durchschnittliche und maximale Werte. Alles wird lokal im Browser verarbeitet; es wird kein Ton aufgenommen oder hochgeladen.",
+      "Smartphone- und Laptop-Mikrofone können 5–10 dB von einem kalibrierten Messgerät abweichen. Nutzen Sie daher den Schieberegler zur Mikrofon-Kalibrierung (-20 bis +20 dB), um ihn an Ihr Gerät anzupassen — der Wert wird automatisch gespeichert. Mit „Ergebniskarte speichern“ laden Sie ein PNG mit Datum, Dauer, Durchschnitts-/Spitzenwert und Einordnung herunter, bereit zum Teilen im 9:16- oder 1:1-Format."
+    ],
+    "tableH3": "Dezibel-Werte im Überblick",
+    "tableHead": ["dB", "Stufe", "Alltagsbeispiel"],
+    "table": [
+      ["0–20", "Sehr leise", "Raschelndes Laub, Tonstudio"],
+      ["20–40", "Leise", "Bibliothek, ruhige Straße nachts"],
+      ["40–60", "Mäßig", "Normales Gespräch, Büro"],
+      ["60–70", "Etwas laut", "Fernseher bei normaler Lautstärke, Waschmaschine"],
+      ["70–85", "Laut", "Staubsauger, belebte Straße"],
+      ["85–100", "Sehr laut", "U-Bahn-Wagen, Motorrad"],
+      ["100–120", "Gehörschädigend", "Konzert, Presslufthammer"],
+      ["120+", "Unmittelbare Gefahr", "Düsentriebwerk beim Start, Schuss"]
+    ],
+    "faqH3": "Häufig gestellte Fragen",
+    "faq": [
+      { "q": "Kann ich diesen Messwert als rechtlichen Nachweis verwenden?", "a": "Nein. Dieses Tool dient nur zur Orientierung und ist bei Lärmbeschwerden oder Streitigkeiten nicht rechtsgültig. Für offizielle Beschwerden benötigen Sie eine Messung mit einem kalibrierten, akkreditierten Schallpegelmesser." },
+      { "q": "Warum zeigen verschiedene Geräte bei gleichem Geräusch unterschiedliche dB-Werte?", "a": "Mikrofon-Hardware und die Audioverarbeitung des Betriebssystems unterscheiden sich je Gerät, sodass derselbe Ton unterschiedlich registriert wird. Eine Kalibrierung in einer ruhigen Umgebung hilft, relative Veränderungen zuverlässiger zu verfolgen." },
+      { "q": "Läuft die Messung weiter, wenn ich den Tab wechsle oder das Handy sperre?", "a": "Mobile Betriebssysteme drosseln den Mikrofonzugriff oft bei Tabs im Hintergrund. Lassen Sie den Tab aktiv und den Bildschirm an, um genaue Ergebnisse zu erhalten." },
+      { "q": "Was ist der Unterschied zwischen Durchschnitts- und Spitzenwert?", "a": "Der Durchschnitt spiegelt die gesamte Schallenergie der Messung wider, der Spitzenwert erfasst den lautesten Einzelmoment. Viele Lärmvorschriften prüfen beide Werte." }
+    ],
+    "disclaimerFull": "Dieses Messgerät dient nur als Orientierung. Die Genauigkeit variiert je nach Gerätemikrofon und ist bei Streitigkeiten oder Beschwerden nicht als rechtsgültiger Nachweis zulässig. Für zertifizierte Messungen nutzen Sie ein kalibriertes Gerät einer akkreditierten Messstelle."
+  }
+}
