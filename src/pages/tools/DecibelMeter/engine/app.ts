@@ -4,11 +4,14 @@
 //
 // Adaptation from the original static-site version: everything that used
 // to run once at module-eval time (DOM lookups, the Three.js visualizer,
-// mutable state) now lives inside initDecibelMeter(), and `lang` / the
-// theme attribute target are passed in explicitly instead of read from
-// document.documentElement — so this module is safe to init/destroy
-// every time the React route for /db mounts and unmounts, not just once
-// per full page load like the original.
+// mutable state) now lives inside initDecibelMeter(), and `lang` is
+// passed in explicitly instead of read from document.documentElement —
+// so this module is safe to init/destroy every time the React route for
+// /db mounts and unmounts, not just once per full page load like the
+// original. Dark/light theming no longer has its own toggle here — it
+// follows the portal's own html.theme-dark/.theme-light state (see
+// decibel-meter.css), the same central source of truth every other
+// portal page uses (src/theme.ts).
 
 import { t, initI18n } from './i18n'
 import { renderHub } from './shared-hub'
@@ -72,7 +75,6 @@ export function initDecibelMeter(lang: string, rootEl: HTMLElement) {
     dayNightToggle: el('dayNightToggle') as HTMLElement | null,
     saveReportBtn: el('saveReportBtn') as HTMLButtonElement,
     micMessage: el('micMessage') as HTMLElement,
-    themeToggle: el('themeToggle') as HTMLButtonElement,
     objCanvas: el('objCanvas') as HTMLCanvasElement,
     objPills: el('objPills') as HTMLElement,
     glassRestoreBtn: el('glassRestoreBtn') as HTMLButtonElement
@@ -406,19 +408,6 @@ export function initDecibelMeter(lang: string, rootEl: HTMLElement) {
     })
   }
 
-  function setupTheme() {
-    const THEME_KEY = 'cometest_db_theme'
-    const saved = localStorage.getItem(THEME_KEY)
-    if (saved) rootEl.dataset.theme = saved
-
-    dom.themeToggle.addEventListener('click', () => {
-      const current = rootEl.dataset.theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
-      const next = current === 'dark' ? 'light' : 'dark'
-      rootEl.dataset.theme = next
-      localStorage.setItem(THEME_KEY, next)
-    })
-  }
-
   function setupVisualizerPills() {
     const buttons = dom.objPills.querySelectorAll('button[data-mode]')
     const activate = (mode: string) => buttons.forEach((b) => b.classList.toggle('active', (b as HTMLElement).dataset.mode === mode))
@@ -448,7 +437,6 @@ export function initDecibelMeter(lang: string, rootEl: HTMLElement) {
   const onBeforeUnload = () => stopStream()
 
   initI18n(lang)
-  setupTheme()
   setupCalibration()
   setupDayNight()
   setupControls()

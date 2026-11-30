@@ -92,3 +92,68 @@ Before deploying any simulation or category changes:
 5. [ ] Inspect browser console - no routing errors
 6. [ ] Test TypeScript build: `npm run build`
 7. [ ] Test dev server: `npm run dev`
+
+---
+
+## `/db` — Decibel Meter tool
+
+`src/pages/tools/DecibelMeter/` (component: `DecibelMeter.tsx`, mounted
+at route `/db` and `/db/:lang`) is a React/TS **port** of a separate,
+standalone project: `D:\WebTools\db-cometest` (deployed independently at
+`db.cometest.com` on Cloudflare, not Vercel). Same file-naming
+convention on both sides (`app.ts`↔`app.js`, `visualizer.ts`↔
+`visualizer.js`, `i18n.ts`↔`i18n.js`, `report-card.ts`↔
+`report-card.js`, same 8 `i18n/*.json` languages: en/ko/ja/de/fr/es/
+zh-tw/zh-cn) but **the two do not sync automatically** — a fix on one
+side must be re-applied by hand on the other if it should apply to
+both. If a report mentions `db.cometest.com` specifically (not
+`cometest.com/db`), that's the *other* repo — see its `CLAUDE.md`.
+
+Key files:
+- `src/pages/tools/DecibelMeter/DecibelMeter.tsx` — the page component.
+  Renders the portal's shared `<Header />` **and then its own second
+  `<header className="site-header">`** (logo + theme toggle + language
+  `<select>`) copied verbatim from the standalone site's markup — this
+  is a known duplicate-header issue (see "Known issues" below).
+- `decibel-meter.css` — scoped entirely under `.db-tool-page` (adapted
+  from the standalone site's `style.css`, which wrote unscoped `:root`/
+  `body` rules; here everything is prefixed so it can't leak into the
+  rest of the portal). Defines its own `--bg`/`--text`/`--accent` etc.
+  CSS variable set independent of the portal's own theme tokens — this
+  is the root cause of the hero-title contrast bug (see below).
+- `engine/*.ts` — the measurement/visualizer/report-card logic, ported
+  near-verbatim from the standalone project's `js/*.js`.
+- `i18n/*.json` — same 8-language content as the standalone project's
+  `data/i18n/*.json`.
+
+### Known issues (reported 2026-11-30, fix in progress / not yet applied)
+
+1. **Hero title unreadable**: `.hero h1` in `decibel-meter.css` doesn't
+   set an explicit `color`, so it inherits `.db-tool-page`'s own
+   `--text` variable — which may not have enough contrast against
+   whatever background is actually painted behind it once this page is
+   nested inside the portal's layout/theme (as opposed to being its own
+   standalone page with full control of `<body>` background).
+2. **Duplicate header bar**: portal's `<Header />` renders, then
+   `DecibelMeter.tsx` renders a second full header row (Cometest logo +
+   🌓 theme toggle + language dropdown) right below it. Needs
+   reconciling — likely either drop the page's own header entirely and
+   wire theme/language controls into the portal's shared `<Header />`,
+   or visually merge them.
+3. **Start button / 3D stage styling** needs to be brought in line with
+   the portal's actual design tokens (not just the standalone site's
+   own `--accent` etc., which were never designed to coexist with the
+   portal's look).
+
+Diagnosis was in progress (reading `decibel-meter.css`, `Header.tsx`,
+portal `theme.ts`/`src/styles/portal.css` to find the actual portal
+color tokens to align to) when work was paused — not yet fixed as of
+this note. Whoever picks this up next: start by reading
+`src/components/Header.tsx` and `src/theme.ts` / `src/styles/portal.css`
+for the portal's real tokens, then reconcile `decibel-meter.css`'s
+independent `--bg`/`--text`/`--accent` set against them rather than
+hardcoding new colors.
+
+Deploy for this project is `npm run build` + git commit/push + Vercel
+(this repo has `.vercel/` already configured) — **different from** the
+standalone project's Cloudflare/Wrangler deploy.

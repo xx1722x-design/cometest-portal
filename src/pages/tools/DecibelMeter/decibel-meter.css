@@ -18,23 +18,15 @@
   --card-shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.06);
   --radius: 18px;
   --radius-sm: 12px;
-  --header-h: 56px;
 }
 
-@media (prefers-color-scheme: dark) {
-  .db-tool-page:not([data-theme="light"]) {
-    --bg: #0b1220;
-    --bg-elevated: #151e2e;
-    --text: #e2e8f0;
-    --text-muted: #94a3b8;
-    --border: #253044;
-    --accent: #38bdf8;
-    --accent-2: #0ea5e9;
-    --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.35);
-  }
-}
-
-.db-tool-page[data-theme="dark"] {
+/* Follows the PORTAL's actual theme state (html.theme-dark / .theme-light,
+   set synchronously by src/theme.ts before first paint) instead of an
+   independent prefers-color-scheme / data-theme toggle. The tool used to
+   have its own disconnected dark-mode switch, which is exactly the
+   "theme drifts per page" bug src/theme.ts's own header comment warns
+   about — this page just never got migrated to the central mechanism. */
+html.theme-dark .db-tool-page {
   --bg: #0b1220;
   --bg-elevated: #151e2e;
   --text: #e2e8f0;
@@ -65,45 +57,14 @@
 
 .db-tool-page a { color: var(--accent); text-decoration: none; }
 
-/* ---------- header ---------- */
-.db-tool-page .site-header {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  height: var(--header-h);
-  display: flex;
-  align-items: center;
-  background: color-mix(in srgb, var(--bg-elevated) 82%, transparent);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border);
-}
-.db-tool-page .header-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-}
-.db-tool-page .hub-logo {
-  font-weight: 800;
-  font-size: 1.05rem;
-  color: var(--text);
-  letter-spacing: -0.02em;
-}
-.db-tool-page .header-actions { display: flex; gap: 8px; }
-.db-tool-page .icon-btn {
-  border: 1px solid var(--border);
-  background: var(--bg);
-  color: var(--text);
-  border-radius: 999px;
-  width: 38px;
-  height: 38px;
-  font-size: 1rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-}
+/* ---------- language select ----------
+   No separate page-level header anymore — the portal's shared <Header />
+   already provides the logo + dark-mode toggle (site-wide, see theme.ts).
+   This select is the one genuinely page-specific control left: it picks
+   between this tool's 8 SEO-dedicated language URLs (/db, /db/ko, ...),
+   which is a different concern from the portal's own in-memory UI
+   language switch (FreshLangMenu / react-i18next), so it can't just be
+   merged into the portal header. */
 .db-tool-page .lang-select {
   border: 1px solid var(--border);
   background: var(--bg);
@@ -116,10 +77,18 @@
   cursor: pointer;
 }
 
-/* ---------- hero ---------- */
-.db-tool-page .hero { padding: 28px 20px 12px; text-align: center; }
-.db-tool-page .hero h1 { font-size: 1.5rem; margin: 0 0 8px; letter-spacing: -0.02em; }
-.db-tool-page .hero .subtitle { color: var(--text-muted); font-size: 0.95rem; margin: 0; }
+/* ---------- hero ----------
+   Named .db-hero (not .hero) on purpose: the portal's own global
+   src/styles/portal.css defines a bare `.hero` rule for its Netflix-style
+   homepage banner (color: #f5f5ff, min-height: clamp(460px,72vh,760px),
+   display:flex, ...) which was silently winning here since this page
+   never set its own `color` on `.hero h1` to override it — that's what
+   made the title render near-white and look unreadable. */
+.db-tool-page .db-hero { position: relative; padding: 20px 20px 12px; text-align: center; }
+.db-tool-page .db-hero h1 { font-size: 1.5rem; margin: 0 0 8px; letter-spacing: -0.02em; color: var(--text); }
+.db-tool-page .db-hero .subtitle { color: var(--text-muted); font-size: 0.95rem; margin: 0; }
+
+.db-tool-page .db-lang-row { display: flex; justify-content: flex-end; margin-bottom: 4px; }
 
 /* ---------- tool card ---------- */
 .db-tool-page .tool-card {
@@ -414,7 +383,7 @@
 /* ---------- responsive ---------- */
 @media (min-width: 640px) {
   .db-tool-page .container { max-width: 680px; }
-  .db-tool-page .hero h1 { font-size: 1.9rem; }
+  .db-tool-page .db-hero h1 { font-size: 1.9rem; }
 }
 
 @media (max-width: 380px) {

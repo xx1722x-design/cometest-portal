@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { useParams } from 'react-router-dom'
 import { Header } from '../../../components/Header'
 import { SiteFooter } from '../../../components/SiteFooter'
 import { initDecibelMeter } from './engine/app'
@@ -153,15 +153,9 @@ export function DecibelMeter() {
       <Header />
 
       <div className="db-tool-page" ref={rootRef} id="dbToolRoot">
-        <header className="site-header">
-          <div className="container header-inner">
-            <Link to="/" id="hubHomeLink" className="hub-logo">
-              Cometest
-            </Link>
-            <div className="header-actions">
-              <button id="themeToggle" className="icon-btn" aria-label="Toggle dark mode" type="button">
-                🌓
-              </button>
+        <main>
+          <section className="db-hero container">
+            <div className="db-lang-row">
               <select id="langSelect" className="lang-select" aria-label="Language" defaultValue={internalPath(current)}>
                 {LANGS.map((l) => (
                   <option key={l.lang} value={internalPath(l)}>
@@ -170,11 +164,6 @@ export function DecibelMeter() {
                 ))}
               </select>
             </div>
-          </div>
-        </header>
-
-        <main>
-          <section className="hero container">
             <h1>{current.ui.heroTitle}</h1>
             <p className="subtitle">{current.ui.heroSubtitle}</p>
           </section>
